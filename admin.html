@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🔐 Admin Moderation Panel</h1>
+</header>
+
+<section class="confession-box">
+  <input type="password" id="adminPass" placeholder="Admin Password">
+  <button onclick="login()">Login</button>
+</section>
+
+<section id="banSection" class="confession-box" style="display:none;">
+  <h3>🚫 Ban Words</h3>
+  <input id="banWord" placeholder="Word or phrase">
+  <button onclick="addBan()">Add</button>
+  <ul id="banList"></ul>
+</section>
+
+<section id="adminWall" class="wall"></section>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #020024, #000);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: cyan;
+  text-shadow: 0 0 20px cyan;
+}
+
+.confession-box {
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+}
+
+textarea, input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid cyan;
+  border-radius: 10px;
+  color: white;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, cyan, magenta);
+  cursor: pointer;
+}
+
+.wall {
+  padding: 30px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 14px;
+}

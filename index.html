@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anonymous Confession Wall</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+  <h1>🧠 Anonymous Confession Wall</h1>
+  <p>Speak freely. No identity. No judgment.</p>
+</header>
+
+<section class="confession-box">
+  <textarea id="confessionInput" placeholder="Write your confession..."></textarea>
+  <button onclick="postConfession()">Post Confession</button>
+</section>
+
+<section id="wall" class="wall"></section>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="script.js"></script>
+<script src="particles.js"></script>
+
+</body>
+</html>
